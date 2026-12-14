@@ -146,6 +146,7 @@ document.addEventListener('DOMContentLoaded', function() {
     'Viet Nam': [14.1, 108.3],
     'Kenya': [-1.3, 36.8],
     'Nigeria': [9.1, 8.7],
+    'Sierra Leone': [8.5, -11.8],
     'Turkiye': [39.0, 35.2],
     'UK': [55.4, -3.4]
   };
