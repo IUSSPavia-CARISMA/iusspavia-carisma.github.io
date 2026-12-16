@@ -1,6 +1,6 @@
 # Maintaining the site
 
-Editors only need the [main guide](../README.md). GitHub Actions builds on main, on demand and on Mondays at 05:23 UTC.
+GitHub Actions builds on main, on demand and on Mondays at 05:23 UTC.
 
 ## Local preview
 
