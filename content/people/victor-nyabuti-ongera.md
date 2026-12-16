@@ -6,7 +6,7 @@ country: Kenya
 orcid: 0000-0002-6603-0718
 photo: victor-ongera.jpeg
 phd_program: Sustainable Development and Climate Change
-website: https://ongevic.github.io/research/
+website: https://ongevic.github.io/index.html
 linkedin: https://www.linkedin.com/in/victor-nyabuti-ongera-156394114/
 ---
 
