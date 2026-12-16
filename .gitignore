@@ -25,3 +25,5 @@ Thumbs.db
 
 # # Files
 # assets/*
+__pycache__/
+.staging-*/

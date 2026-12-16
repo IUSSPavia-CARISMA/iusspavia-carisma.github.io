@@ -1,0 +1,16 @@
+---
+layout: default
+---
+{% assign course_id = page.url | split: '/' | last %}
+{% assign details = content | strip %}
+{% assign card = '/education/' | relative_url | append: '#' | append: course_id %}
+<div class="container page-content">
+  {% if details != '' %}
+    <a href="{{ card }}">← All courses</a>
+    <h1 class="page-title">{{ page.title | escape }}</h1>
+    <div class="prose-block">{{ content }}</div>
+  {% else %}
+    <script>window.location.replace({{ card | jsonify }});</script>
+    <a href="{{ card }}">View {{ page.title | escape }} on the Education page</a>
+  {% endif %}
+</div>

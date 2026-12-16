@@ -1,0 +1,608 @@
+[
+  {
+    "key": "10.1016/j.renene.2026.126467",
+    "doi": "https://doi.org/10.1016/j.renene.2026.126467",
+    "title": "Assessment of photovoltaic energy potential over Italy from an ensemble of convection permitting climate models",
+    "journal": "Renewable Energy",
+    "authors": "Milan Mathew, Giorgia Fosser, Marco Gaetani, Anna Malagò, Alberto Ravasi, Andreas Will, Eleni Katragkou, Stergios Kartsios, et al.",
+    "members": [
+      "giorgia-fosser",
+      "marco-gaetani"
+    ],
+    "year": 2026,
+    "published": "2026-12-01"
+  },
+  {
+    "key": "10.1016/j.buildenv.2026.115382",
+    "doi": "https://doi.org/10.1016/j.buildenv.2026.115382",
+    "title": "Influence of hill-like topography on wind flow characteristics in downstream urban building arrays",
+    "journal": "Building and Environment",
+    "authors": "Jia Tang, Jianhan Yu, Hatem Alrawashdeh, Alessio Ricci, Zhongwei Shen, Yingzi Zhong",
+    "members": [
+      "alessio-ricci"
+    ],
+    "year": 2026,
+    "published": "2026-12-01"
+  },
+  {
+    "key": "10.1016/j.ijdrr.2026.106512",
+    "doi": "https://doi.org/10.1016/j.ijdrr.2026.106512",
+    "title": "Strategic implementation of green roofs for urban pluvial flood risk reduction: A case study of Milan, Italy",
+    "journal": "International Journal of Disaster Risk Reduction",
+    "authors": "Ahmed Owais Durrani, Marcello Arosio, Maria Pregnolato",
+    "members": [
+      "marcello-arosio",
+      "owais-ahmed-durrani"
+    ],
+    "year": 2026,
+    "published": "2026-11-01"
+  },
+  {
+    "key": "10.1016/j.engstruct.2026.123292",
+    "doi": "https://doi.org/10.1016/j.engstruct.2026.123292",
+    "title": "LES simulations of downburst-ABL wind interactions and their impact on building aerodynamic loads",
+    "journal": "Engineering Structures",
+    "authors": "Mohammad Hadavi, Djordje Romanic, Alessio Ricci",
+    "members": [
+      "alessio-ricci"
+    ],
+    "year": 2026,
+    "published": "2026-11-01"
+  },
+  {
+    "key": "10.5194/wcd-7-2107-2026",
+    "doi": "https://doi.org/10.5194/wcd-7-2107-2026",
+    "title": "Large-scale drivers of compounding hot and dry events in three breadbasket regions",
+    "journal": "Weather and Climate Dynamics",
+    "authors": "Natalia Castillo Bautista, Marco Gaetani, Leonard F. Borchert, Benjamin Poschlod, Lukas Brunner, Jana Sillmann, Mario L. V. Martina",
+    "members": [
+      "marco-gaetani",
+      "mario-martina"
+    ],
+    "year": 2026,
+    "published": "2026-10-30"
+  },
+  {
+    "key": "10.1002/cli2.70063",
+    "doi": "https://doi.org/10.1002/cli2.70063",
+    "title": "A Framework for Quantifying Diverse Multi‐Hazard Interactions to Enhance Climate Resilience",
+    "journal": "Climate Resilience and Sustainability",
+    "authors": "Mohammed Sarfaraz Gani Adnan, Christopher J. White, Eleonora Perugini, Esther Hlíðar Jensen, Talfan Barnie, Natalia Castillo, Marcello Arosio, Enrico Tubaldi, et al.",
+    "members": [
+      "marcello-arosio",
+      "marco-gaetani"
+    ],
+    "year": 2026,
+    "published": "2026-09-05"
+  },
+  {
+    "key": "10.1016/j.advengsoft.2026.104214",
+    "doi": "https://doi.org/10.1016/j.advengsoft.2026.104214",
+    "title": "Characterizing wind conditions in port areas by CFD: A new analytical model for the mean wind speed profile in and above the canopy layer",
+    "journal": "Advances in Engineering Software",
+    "authors": "A. Ricci, B. Blocken",
+    "members": [
+      "alessio-ricci"
+    ],
+    "year": 2026,
+    "published": "2026-08-01"
+  },
+  {
+    "key": "10.1088/1748-9326/ae8c55",
+    "doi": "https://doi.org/10.1088/1748-9326/ae8c55",
+    "title": "Windows of opportunity in the prediction of dry and wet seasonal climate anomalies: a case study for the Middle East in autumn",
+    "journal": "Environmental Research Letters",
+    "authors": "Thomas Dal Monte, Andrea Alessandri, Annalisa Cherchi, Markus Donat, Marco Gaetani",
+    "members": [
+      "marco-gaetani"
+    ],
+    "year": 2026,
+    "published": "2026-07-28"
+  },
+  {
+    "key": "10.1007/s10584-026-04203-7",
+    "doi": "https://doi.org/10.1007/s10584-026-04203-7",
+    "title": "High resolution assessment of forest wind risk under historical and future climate conditions",
+    "journal": "Climatic Change",
+    "authors": "Tommaso Baggio, Giorgia Fosser, Tommaso Locatelli, Emanuele Lingua",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2026,
+    "published": "2026-05-01"
+  },
+  {
+    "key": "10.5194/gmd-19-2881-2026",
+    "doi": "https://doi.org/10.5194/gmd-19-2881-2026",
+    "title": "Towards improved Euro-Mediterranean discharge simulations in regional coupled climate models: a comparative assessment of hydrologic performance",
+    "journal": "Geoscientific Model Development",
+    "authors": "Mohamed Hamitouche, Giorgia Fosser, Arezoo RafieeiNasab, Alessandro Anav",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2026,
+    "published": "2026-04-16"
+  },
+  {
+    "key": "10.1016/j.jfluidstructs.2026.104515",
+    "doi": "https://doi.org/10.1016/j.jfluidstructs.2026.104515",
+    "title": "A numerical investigation on the interaction of a thunderstorm downburst and an atmospheric boundary layer wind",
+    "journal": "Journal of Fluids and Structures",
+    "authors": "J. Žužul, A. Ricci, M. Burlando",
+    "members": [
+      "alessio-ricci"
+    ],
+    "year": 2026,
+    "published": "2026-04-01"
+  },
+  {
+    "key": "10.1016/j.jhydrol.2025.133822",
+    "doi": "https://doi.org/10.1016/j.jhydrol.2025.133822",
+    "title": "Future precipitation extremes: Differential changes from point to catchment scale revealed by a convection-permitting model ensemble",
+    "journal": "Journal of Hydrology",
+    "authors": "Petr Vohnicky, Eleonora Dallan, Francesco Marra, Giorgia Fosser, Marco Borga",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2025,
+    "published": "2025-12-01"
+  },
+  {
+    "key": "10.5194/acp-25-16127-2025",
+    "doi": "https://doi.org/10.5194/acp-25-16127-2025",
+    "title": "Elemental composition, iron mineralogy, and solubility of anthropogenic and natural mineral dust aerosols in Namibia: a case study analysis from the AEROCLO-sA campaign – Part 2",
+    "journal": "Atmospheric Chemistry and Physics",
+    "authors": "Paola Formenti, Chiara Giorio, Karine Desboeufs, Alexander Zherebker, Marco Gaetani, Clarissa Baldo, Gautier Landrot, Simona Montebello, et al.",
+    "members": [
+      "marco-gaetani"
+    ],
+    "year": 2025,
+    "published": "2025-11-19"
+  },
+  {
+    "key": "10.5194/wes-10-2551-2025",
+    "doi": "https://doi.org/10.5194/wes-10-2551-2025",
+    "title": "Brief communication: Enhanced representation of the power spectra of wind speed in convection-permitting models",
+    "journal": "Wind Energy Science",
+    "authors": "Nathalia Correa-Sánchez, Xiaoli Guo Larsén, Giorgia Fosser, Eleonora Dallan, Marco Borga, Francesco Marra",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2025,
+    "published": "2025-11-11"
+  },
+  {
+    "key": "10.1029/2025ef006285",
+    "doi": "https://doi.org/10.1029/2025ef006285",
+    "title": "Projecting Future Flood Losses to Company Assets in Europe: The Role of Precautionary Measures",
+    "journal": "Earth's Future",
+    "authors": "Bhadra Devadas, Dominik Paprotny, Heidi Kreibich, Max Steinhausen, Laurens J. N. Oostwegel, Thijs Endendijk, Lukas Schoppa, Alessio Domeneghetti, et al.",
+    "members": [
+      "francesco-dottori"
+    ],
+    "year": 2025,
+    "published": "2025-11-01"
+  },
+  {
+    "key": "10.5194/nhess-25-4263-2025",
+    "doi": "https://doi.org/10.5194/nhess-25-4263-2025",
+    "title": "Review article: Towards multi-hazard and multi-risk indicators – a review and recommendations for development and implementation",
+    "journal": "Natural Hazards and Earth System Sciences",
+    "authors": "Christopher J. White, Mohammed Sarfaraz Gani Adnan, Marcello Arosio, Stephanie Buller, YoungHwa Cha, Roxana Ciurean, Julia M. Crummy, Melanie Duncan, et al.",
+    "members": [
+      "marcello-arosio"
+    ],
+    "year": 2025,
+    "published": "2025-10-31"
+  },
+  {
+    "key": "10.1007/s00382-025-07872-9",
+    "doi": "https://doi.org/10.1007/s00382-025-07872-9",
+    "title": "Skilful seasonal predictions of droughts in the Mediterranean region",
+    "journal": "Climate Dynamics",
+    "authors": "Thomas Dal Monte, Andrea Alessandri, Annalisa Cherchi, Marco Gaetani",
+    "members": [],
+    "year": 2025,
+    "published": "2025-10-28"
+  },
+  {
+    "key": "10.1016/j.jhydrol.2025.133324",
+    "doi": "https://doi.org/10.1016/j.jhydrol.2025.133324",
+    "title": "Orographic control on bias and uncertainty in extreme sub-daily precipitation simulations from a convection-permitting ensemble",
+    "journal": "Journal of Hydrology",
+    "authors": "Nathalia Correa-Sánchez, Eleonora Dallan, Francesco Marra, Giorgia Fosser, Marco Borga",
+    "members": [],
+    "year": 2025,
+    "published": "2025-10-01"
+  },
+  {
+    "key": "10.1016/j.eja.2025.127790",
+    "doi": "https://doi.org/10.1016/j.eja.2025.127790",
+    "title": "The use of ecoclimatic indices to investigate climate impact on wine grape yield at local scale",
+    "journal": "European Journal of Agronomy",
+    "authors": "Laura T. Massano, Benjamin Bois, Marielle Adrian, Giorgia Fosser, Marco Gaetani",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2025,
+    "published": "2025-10-01"
+  },
+  {
+    "key": "10.1016/j.uclim.2025.102544",
+    "doi": "https://doi.org/10.1016/j.uclim.2025.102544",
+    "title": "CFD simulation of pollutant dispersion in a street canyon with realistic car sources: The potential of green infrastructure configurations",
+    "journal": "Urban Climate",
+    "authors": "Peng Qin, Alessio Ricci, Bert Blocken",
+    "members": [],
+    "year": 2025,
+    "published": "2025-08-01"
+  },
+  {
+    "key": "10.1038/s41612-025-01121-w",
+    "doi": "https://doi.org/10.1038/s41612-025-01121-w",
+    "title": "Unravelling drivers of the future Mediterranean precipitation paradox during cyclones",
+    "journal": "npj Climate and Atmospheric Science",
+    "authors": "Marco Chericoni, Giorgia Fosser, Emmanouil Flaounas, Marco Gaetani, Alessandro Anav",
+    "members": [],
+    "year": 2025,
+    "published": "2025-07-09"
+  },
+  {
+    "key": "10.3390/infrastructures10070152",
+    "doi": "https://doi.org/10.3390/infrastructures10070152",
+    "title": "Exposure Modeling of Transmission Towers for Large-Scale Natural Hazard Risk Assessments Based on Deep-Learning Object Detection Models",
+    "journal": "Infrastructures",
+    "authors": "Luigi Cesarini, Rui Figueiredo, Xavier Romão, Mario Martina",
+    "members": [
+      "mario-martina"
+    ],
+    "year": 2025,
+    "published": "2025-06-23"
+  },
+  {
+    "key": "10.5194/wcd-6-627-2025",
+    "doi": "https://doi.org/10.5194/wcd-6-627-2025",
+    "title": "Extreme Mediterranean cyclones and associated variables in an atmosphere-only vs. an ocean-coupled regional model",
+    "journal": "Weather and Climate Dynamics",
+    "authors": "Marco Chericoni, Giorgia Fosser, Emmanouil Flaounas, Gianmaria Sannino, Alessandro Anav",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2025,
+    "published": "2025-06-18"
+  },
+  {
+    "key": "10.5194/nhess-25-1655-2025",
+    "doi": "https://doi.org/10.5194/nhess-25-1655-2025",
+    "title": "Advancing nearshore and onshore tsunami hazard approximation with machine learning surrogates",
+    "journal": "Natural Hazards and Earth System Sciences",
+    "authors": "Naveen Ragu Ramalingam, Kendra Johnson, Marco Pagani, Mario L. V. Martina",
+    "members": [
+      "mario-martina"
+    ],
+    "year": 2025,
+    "published": "2025-05-09"
+  },
+  {
+    "key": "10.1063/5.0260452",
+    "doi": "https://doi.org/10.1063/5.0260452",
+    "title": "Wind effects on mechanically depressurized indoor containment zones: Impact of uncertainties in computational fluid dynamics wind pressure on ventilation network model output",
+    "journal": "Physics of Fluids",
+    "authors": "A. K. R. Jayakumari, A. Ricci, R. Guichard, S. Gillmeier, B. Blocken",
+    "members": [
+      "alessio-ricci"
+    ],
+    "year": 2025,
+    "published": "2025-04-01"
+  },
+  {
+    "key": "10.5194/hess-29-1221-2025",
+    "doi": "https://doi.org/10.5194/hess-29-1221-2025",
+    "title": "Impact of runoff schemes on global flow discharge: a comprehensive analysis using the Noah-MP and CaMa-Flood models",
+    "journal": "Hydrology and Earth System Sciences",
+    "authors": "Mohamed Hamitouche, Giorgia Fosser, Alessandro Anav, Cenlin He, Tzu-Shun Lin",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2025,
+    "published": "2025-03-04"
+  },
+  {
+    "key": "10.1016/j.buildenv.2025.112664",
+    "doi": "https://doi.org/10.1016/j.buildenv.2025.112664",
+    "title": "Atmospheric wind effects on depressurization for indoor asbestos pollution containment: Experimental analysis and a ventilation network model validation",
+    "journal": "Building and Environment",
+    "authors": "A.K.R. Jayakumari, R. Guichard, S. Gillmeier, A. Ricci, B. Blocken",
+    "members": [],
+    "year": 2025,
+    "published": "2025-03-01"
+  },
+  {
+    "key": "10.1002/wcc.70005",
+    "doi": "https://doi.org/10.1002/wcc.70005",
+    "title": "Changes in the Regional Water Cycle and Their Impact on Societies",
+    "journal": "WIREs Climate Change",
+    "authors": "F. H. Lambert, R. P. Allan, A. Behrangi, M. P. Byrne, P. Ceppi, R. Chadwick, P. J. Durack, G. Fosser, et al.",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2025,
+    "published": "2025-03-01"
+  },
+  {
+    "key": "10.1016/j.jebo.2025.106896",
+    "doi": "https://doi.org/10.1016/j.jebo.2025.106896",
+    "title": "A high resolution input–output model to assess the economic impact of floods",
+    "journal": "Journal of Economic Behavior & Organization",
+    "authors": "Jlenia Di Noia, Alessandro Caiani, Luigi Cesarini, Marcello Arosio, Beatrice Monteleone",
+    "members": [
+      "marcello-arosio"
+    ],
+    "year": 2025,
+    "published": "2025-02-01"
+  },
+  {
+    "key": "10.1016/j.ijdrr.2025.105236",
+    "doi": "https://doi.org/10.1016/j.ijdrr.2025.105236",
+    "title": "Flood risk assessment of cultural heritage across countries and spatial scales",
+    "journal": "International Journal of Disaster Risk Reduction",
+    "authors": "Elisa G.L. Nobile, Rui Figueiredo, Chiara Arrighi, Xavier Romão, Mario L.V. Martina",
+    "members": [
+      "elisa-nobile"
+    ],
+    "year": 2025,
+    "published": "2025-02-01"
+  },
+  {
+    "key": "10.5194/nhess-25-403-2025",
+    "doi": "https://doi.org/10.5194/nhess-25-403-2025",
+    "title": "Large-scale flood risk assessment in data-scarce areas: an application to Central Asia",
+    "journal": "Natural Hazards and Earth System Sciences",
+    "authors": "Paola Ceresa, Gianbattista Bussi, Simona Denaro, Gabriele Coccia, Paolo Bazzurro, Mario Martina, Ettore Fagà, Carlos Avelar, et al.",
+    "members": [
+      "mario-martina"
+    ],
+    "year": 2025,
+    "published": "2025-01-28"
+  },
+  {
+    "key": "10.5194/nhess-24-4293-2024",
+    "doi": "https://doi.org/10.5194/nhess-24-4293-2024",
+    "title": "Using a convection-permitting climate model to assess wine grape productivity: two case studies in Italy",
+    "journal": "Natural Hazards and Earth System Sciences",
+    "authors": "Laura T. Massano, Giorgia Fosser, Marco Gaetani, Cécile Caillaud",
+    "members": [
+      "giorgia-fosser",
+      "marco-gaetani"
+    ],
+    "year": 2024,
+    "published": "2024-12-03"
+  },
+  {
+    "key": "10.1016/j.scitotenv.2024.177099",
+    "doi": "https://doi.org/10.1016/j.scitotenv.2024.177099",
+    "title": "Modeling traffic pollutants in a street canyon by CFD: Idealized line sources versus multiple realistic car sources",
+    "journal": "Science of The Total Environment",
+    "authors": "P. Qin, A. Ricci, B. Blocken",
+    "members": [],
+    "year": 2024,
+    "published": "2024-12-01"
+  },
+  {
+    "key": "10.1029/2024ef005185",
+    "doi": "https://doi.org/10.1029/2024ef005185",
+    "title": "Dynamical Factors Heavily Modulate the Future Increase of Sub‐Daily Extreme Precipitation in the Alpine‐Mediterranean Region",
+    "journal": "Earth's Future",
+    "authors": "Eleonora Dallan, Francesco Marra, Giorgia Fosser, Marco Marani, Marco Borga",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2024,
+    "published": "2024-11-28"
+  },
+  {
+    "key": "10.1016/j.jenvman.2024.122698",
+    "doi": "https://doi.org/10.1016/j.jenvman.2024.122698",
+    "title": "Towards an improved wind effect assessment for asbestos abatement: A methodology for reduced-scale experiments",
+    "journal": "Journal of Environmental Management",
+    "authors": "A.K.R. Jayakumari, R. Guichard, A. Ricci, S. Gillmeier, B. Blocken",
+    "members": [
+      "alessio-ricci"
+    ],
+    "year": 2024,
+    "published": "2024-11-01"
+  },
+  {
+    "key": "10.1016/j.buildenv.2024.111950",
+    "doi": "https://doi.org/10.1016/j.buildenv.2024.111950",
+    "title": "On the accuracy of idealized sources in CFD simulations of pollutant dispersion in an urban street canyon",
+    "journal": "Building and Environment",
+    "authors": "Peng Qin, Alessio Ricci, Bert Blocken",
+    "members": [
+      "alessio-ricci"
+    ],
+    "year": 2024,
+    "published": "2024-11-01"
+  },
+  {
+    "key": "10.1016/j.ijdrr.2024.104755",
+    "doi": "https://doi.org/10.1016/j.ijdrr.2024.104755",
+    "title": "Unveiling the assessment process behind an integrated flood risk management plan",
+    "journal": "International Journal of Disaster Risk Reduction",
+    "authors": "M. Arosio, C. Arrighi, R. Bonomelli, A. Domeneghetti, G. Farina, D. Molinari, B. Monteleone, A.R. Scorzini, et al.",
+    "members": [
+      "marcello-arosio"
+    ],
+    "year": 2024,
+    "published": "2024-10-01"
+  },
+  {
+    "key": "10.1016/j.compfluid.2024.106393",
+    "doi": "https://doi.org/10.1016/j.compfluid.2024.106393",
+    "title": "Vortex dynamics and radial outflow velocity evolution in downburst-like winds",
+    "journal": "Computers & Fluids",
+    "authors": "Josip Žužul, Alessio Ricci, Massimiliano Burlando, Bert Blocken, Giovanni Solari",
+    "members": [
+      "alessio-ricci"
+    ],
+    "year": 2024,
+    "published": "2024-10-01"
+  },
+  {
+    "key": "10.5194/hess-28-3983-2024",
+    "doi": "https://doi.org/10.5194/hess-28-3983-2024",
+    "title": "Merging modelled and reported flood impacts in Europe in a combined flood event catalogue for 1950–2020",
+    "journal": "Hydrology and Earth System Sciences",
+    "authors": "Dominik Paprotny, Belinda Rhein, Michalis I. Vousdoukas, Paweł Terefenko, Francesco Dottori, Simon Treu, Jakub Śledziowski, Luc Feyen, et al.",
+    "members": [
+      "francesco-dottori"
+    ],
+    "year": 2024,
+    "published": "2024-09-02"
+  },
+  {
+    "key": "10.5194/cp-20-1735-2024",
+    "doi": "https://doi.org/10.5194/cp-20-1735-2024",
+    "title": "Mid-Holocene climate at mid-latitudes: assessing the impact of Saharan greening",
+    "journal": "Climate of the Past",
+    "authors": "Marco Gaetani, Gabriele Messori, Francesco S. R. Pausata, Shivangi Tiwari, M. Carmen Alvarez Castro, Qiong Zhang",
+    "members": [
+      "marco-gaetani"
+    ],
+    "year": 2024,
+    "published": "2024-08-07"
+  },
+  {
+    "key": "10.1007/s11012-024-01826-x",
+    "doi": "https://doi.org/10.1007/s11012-024-01826-x",
+    "title": "Review of OpenFOAM applications in the computational wind engineering: from wind environment to wind structural engineering",
+    "journal": "Meccanica",
+    "authors": "Alessio Ricci",
+    "members": [],
+    "year": 2024,
+    "published": "2024-06-06"
+  },
+  {
+    "key": "10.1016/j.compag.2024.108933",
+    "doi": "https://doi.org/10.1016/j.compag.2024.108933",
+    "title": "Comparison of deep learning models for milk production forecasting at national scale",
+    "journal": "Computers and Electronics in Agriculture",
+    "authors": "Luigi Cesarini, Rui Gonçalves, Mario Martina, Xavier Romão, Beatrice Monteleone, Fernando Lobo Pereira, Rui Figueiredo",
+    "members": [],
+    "year": 2024,
+    "published": "2024-06-01"
+  },
+  {
+    "key": "10.1007/s11012-024-01816-z",
+    "doi": "https://doi.org/10.1007/s11012-024-01816-z",
+    "title": "An automated geometry generation procedure for CWE applications in OpenFOAM: the case study of a thunderstorm downburst moving over Genoa city",
+    "journal": "Meccanica",
+    "authors": "Josip Žužul, Alessio Ricci, Massimiliano Burlando",
+    "members": [],
+    "year": 2024,
+    "published": "2024-05-23"
+  },
+  {
+    "key": "10.1007/s11012-024-01810-5",
+    "doi": "https://doi.org/10.1007/s11012-024-01810-5",
+    "title": "On the reliability of the dynamic terrain method to generate ABL winds for environmental applications",
+    "journal": "Meccanica",
+    "authors": "Theodore Potsis, Alessio Ricci, Ted Stathopoulos",
+    "members": [],
+    "year": 2024,
+    "published": "2024-05-13"
+  },
+  {
+    "key": "10.1029/2023wr035969",
+    "doi": "https://doi.org/10.1029/2023wr035969",
+    "title": "A Method to Assess and Explain Changes in Sub‐Daily Precipitation Return Levels From Convection‐Permitting Simulations",
+    "journal": "Water Resources Research",
+    "authors": "Eleonora Dallan, Marco Borga, Giorgia Fosser, Antonio Canale, Bardia Roghani, Marco Marani, Francesco Marra",
+    "members": [
+      "giorgia-fosser"
+    ],
+    "year": 2024,
+    "published": "2024-05-01"
+  },
+  {
+    "key": "10.1016/j.jweia.2024.105711",
+    "doi": "https://doi.org/10.1016/j.jweia.2024.105711",
+    "title": "CFD simulation of aerodynamic forces on the DrivAer car model: Impact of computational parameters",
+    "journal": "Journal of Wind Engineering and Industrial Aerodynamics",
+    "authors": "Peng Qin, Alessio Ricci, Bert Blocken",
+    "members": [
+      "alessio-ricci"
+    ],
+    "year": 2024,
+    "published": "2024-05-01"
+  },
+  {
+    "key": "10.5194/acp-24-4265-2024",
+    "doi": "https://doi.org/10.5194/acp-24-4265-2024",
+    "title": "The radiative impact of biomass burning aerosols on dust emissions over Namibia and the long-range transport of smoke observed during the Aerosols, Radiation and Clouds in southern Africa (AEROCLO-sA) campaign",
+    "journal": "Atmospheric Chemistry and Physics",
+    "authors": "Cyrille Flamant, Jean-Pierre Chaboureau, Marco Gaetani, Kerstin Schepanski, Paola Formenti",
+    "members": [
+      "marco-gaetani"
+    ],
+    "year": 2024,
+    "published": "2024-04-10"
+  },
+  {
+    "key": "10.1038/s41612-024-00600-w",
+    "doi": "https://doi.org/10.1038/s41612-024-00600-w",
+    "title": "Convection-permitting climate models offer more certain extreme rainfall projections",
+    "journal": "npj Climate and Atmospheric Science",
+    "authors": "Giorgia Fosser, Marco Gaetani, Elizabeth J. Kendon, Marianna Adinolfi, Nikolina Ban, Danijel Belušić, Cécile Caillaud, João A. M. Careto, et al.",
+    "members": [
+      "giorgia-fosser",
+      "marco-gaetani"
+    ],
+    "year": 2024,
+    "published": "2024-02-28"
+  },
+  {
+    "key": "10.1175/bams-d-23-0230.1",
+    "doi": "https://doi.org/10.1175/bams-d-23-0230.1",
+    "title": "Cyclogenesis in the Tropical Atlantic: First Scientific Highlights from the Clouds–Atmospheric Dynamics–Dust Interactions in West Africa (CADDIWA) Field Campaign",
+    "journal": "Bulletin of the American Meteorological Society",
+    "authors": "Cyrille Flamant, Jean-Pierre Chaboureau, Julien Delanoë, Marco Gaetani, Cédric Jamet, Christophe Lavaysse, Olivier Bock, Maurus Borne, et al.",
+    "members": [],
+    "year": 2024,
+    "published": "2024-02-01"
+  },
+  {
+    "key": "10.1093/icc/dtae006",
+    "doi": "https://doi.org/10.1093/icc/dtae006",
+    "title": "Fiscal transfers and common debt in a Monetary Union: a multi-country agent–based stock flow consistent model",
+    "journal": "Industrial and Corporate Change",
+    "authors": "Alessandro Caiani, Ermanno Catullo",
+    "members": [],
+    "year": 2024,
+    "published": "2024-01-29"
+  },
+  {
+    "key": "10.5194/nhess-24-199-2024",
+    "doi": "https://doi.org/10.5194/nhess-24-199-2024",
+    "title": "Impact-based flood forecasting in the Greater Horn of Africa",
+    "journal": "Natural Hazards and Earth System Sciences",
+    "authors": "Lorenzo Alfieri, Andrea Libertino, Lorenzo Campo, Francesco Dottori, Simone Gabellani, Tatiana Ghizzoni, Alessandro Masoero, Lauro Rossi, et al.",
+    "members": [
+      "francesco-dottori"
+    ],
+    "year": 2024,
+    "published": "2024-01-26"
+  },
+  {
+    "key": "10.3390/land13020140",
+    "doi": "https://doi.org/10.3390/land13020140",
+    "title": "Integrated Flood Impact and Vulnerability Assessment Using a Multi-Sensor Earth Observation Mission with the Perspective of an Operational Service in Lombardy, Italy",
+    "journal": "Land",
+    "authors": "Margherita Righini, Ignacio Gatti, Andrea Taramelli, Marcello Arosio, Emiliana Valentini, Serena Sapio, Emma Schiavon",
+    "members": [
+      "marcello-arosio"
+    ],
+    "year": 2024,
+    "published": "2024-01-26"
+  }
+]

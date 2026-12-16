@@ -1,0 +1,66 @@
+---
+layout: default
+---
+
+<section class="centre-hero" markdown="0">
+  <div class="container centre-hero-shell">
+    <div class="centre-hero-main">
+      <h1 class="centre-title">{{ site.lab.full_name }}</h1>
+      <p class="centre-acronym">{{ site.lab.name }}</p>
+      <p class="centre-summary">Research centre on climate change, impacts and risk management at <a href="{{ site.lab.iuss_pavia.href }}" target="_blank" rel="noreferrer">{{ site.lab.iuss_pavia.name }}</a></p>
+    </div>
+    {% include hero-slider.html %}
+  </div>
+</section>
+
+<div class="container home-updates">
+  <section>
+    <div class="updates-title">
+      <h2>News</h2><a href="{{ '/news/' | relative_url }}">All news →</a>
+    </div>
+    {% assign latest_news = site.news | sort: "date" | reverse %}
+    {% for post in latest_news limit:3 %}
+      <a class="update-row" href="{{ post.url | relative_url }}">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
+        <span>{{ post.title | escape }}</span>
+      </a>
+    {% endfor %}
+  </section>
+  <section>
+    <div class="updates-title">
+      <h2>Outreach</h2><a href="{{ '/outreach/' | relative_url }}">All outreach →</a>
+    </div>
+    {% for event in site.data.events limit:1 %}
+      <h3>{{ event.title | escape }}</h3>
+      <ul>{% for card in event.cards limit:3 %}
+        <li>{{ card | newline_to_br | split: '<br />' | first | markdownify | strip_html | strip | escape_once }}</li>
+      {% endfor %}</ul>
+    {% endfor %}
+  </section>
+</div>
+
+<section class="centre-section" markdown="0">
+  <div class="container prose-block">
+    {{ content | replace: "<ul>", '<ul class="plain-list">' }}
+  </div>
+</section>
+
+<section class="centre-section" markdown="0">
+  <div class="container">
+    <h2>Latest publications</h2>
+    <div class="publications-grid">
+      {% for pub in site.data.member_articles limit:3 %}
+      <article class="publication-card">
+        <span class="publication-card-year">{{ pub.year | escape }}</span>
+        <h3 class="publication-card-title">{{ pub.title | escape }}</h3>
+        <p class="publication-card-authors">{{ pub.authors | escape }}</p>
+        <p class="publication-card-journal"><em>{{ pub.journal | escape }}</em></p>
+        <a href="{{ pub.doi | escape }}" target="_blank" rel="noreferrer" class="publication-card-link">View publication →</a>
+      </article>
+      {% endfor %}
+    </div>
+    <div class="news-view-all">
+      <a href="{{ '/publications/' | relative_url }}" class="btn btn-secondary">View all publications</a>
+    </div>
+  </div>
+</section>

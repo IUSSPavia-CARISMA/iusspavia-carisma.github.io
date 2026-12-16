@@ -1,0 +1,23 @@
+<footer class="site-footer">
+  <div class="container footer-container">
+    <div class="footer-info">
+      <p class="footer-title">{{ site.lab.name }}</p>
+      <p class="footer-desc">{{ site.lab.full_name }}</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="{{ '/resources/' | relative_url }}">Resources</a>
+      <a href="{{ '/outreach/' | relative_url }}">Outreach</a>
+      <a href="{{ '/contact/' | relative_url }}">Contact</a>
+    </nav>
+    <div class="footer-logos">
+      <a href="{{ site.lab.iuss_pavia.href }}" target="_blank" rel="noreferrer">
+        <img class="footer-logo iuss-mark" src="{{ '/assets/img/iuss-rgb-02.png' | relative_url }}" alt="IUSS Pavia" width="4878" height="1551">
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; {{ site.time | date: "%Y" }} {{ site.lab.name }}. All rights reserved.</p>
+    </div>
+  </div>
+</footer>

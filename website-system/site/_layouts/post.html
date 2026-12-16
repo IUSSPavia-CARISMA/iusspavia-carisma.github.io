@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<article class="container post-content">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <div class="post-meta">
+      {% if page.date %}
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      {% endif %}
+      {% if page.author %}
+        <span class="post-author">By {{ page.author }}</span>
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="post-body">
+    {{ content }}
+    {% if page.contact_email and page.contact_email != '' %}
+      {% assign contact_name = page.contact_name | default: 'the event organiser' %}
+      <div class="event-contact">
+        <strong>{{ page.contact_label | default: "Contact" | escape }}</strong>
+        {{ page.contact_name | escape }}
+        {% include email-icon.html address=page.contact_email recipient=contact_name %}
+      </div>
+    {% endif %}
+  </div>
+</article>

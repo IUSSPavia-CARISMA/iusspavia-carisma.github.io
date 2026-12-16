@@ -1,0 +1,110 @@
+<header class="site-header">
+  <div class="container header-container">
+    <a href="{{ '/' | relative_url }}" class="site-logo">
+      <img class="logo-icon logo-light" src="{{ '/assets/img/carisma_logo.png' | relative_url }}" alt="CARISMA Logo">
+      <img class="logo-icon logo-dark" src="{{ '/assets/img/carisma_logo_negative.png' | relative_url }}" alt="CARISMA Logo">
+      <img class="logo-icon iuss-mark" src="{{ '/assets/img/iuss-rgb-02.png' | relative_url }}" alt="IUSS Pavia" width="4878" height="1551">
+    </a>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="main-nav">Menu <span aria-hidden="true">☰</span></button>
+    <nav id="main-nav" class="site-nav" aria-label="Main">
+      <ul class="nav-root">
+        {% assign current_section = page.url | split: '/' | slice: 1 | first %}
+        {% for item in site.navigation %}
+          {% if item.children %}
+            {% assign group_active = false %}
+            {% for child in item.children %}
+              {% assign child_section = child.url | split: '/' | slice: 1 | first %}
+              {% if child_section == current_section %}{% assign group_active = true %}{% endif %}
+            {% endfor %}
+            <li class="nav-group{% if group_active %} is-active{% endif %}">
+              <button type="button" class="nav-group-label" aria-controls="nav-group-{{ forloop.index }}" aria-expanded="false">{{ item.title | escape }}<span class="nav-caret" aria-hidden="true">▾</span></button>
+              <ul id="nav-group-{{ forloop.index }}" class="nav-submenu">
+                {% for child in item.children %}
+                  {% assign child_section = child.url | split: '/' | slice: 1 | first %}
+                  <li><a href="{{ child.url | relative_url }}"{% if child_section == current_section %} class="active" aria-current="location"{% endif %}>{{ child.title | escape }}</a></li>
+                {% endfor %}
+              </ul>
+            </li>
+          {% else %}
+            {% assign item_section = item.url | split: '/' | slice: 1 | first %}
+            <li class="nav-single"><a href="{{ item.url | relative_url }}"{% if item_section == current_section %} class="active" aria-current="location"{% endif %}>{{ item.title | escape }}</a></li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+      <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="5"></circle>
+        <line x1="12" y1="1" x2="12" y2="3"></line>
+        <line x1="12" y1="21" x2="12" y2="23"></line>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+        <line x1="1" y1="12" x2="3" y2="12"></line>
+        <line x1="21" y1="12" x2="23" y2="12"></line>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+      </svg>
+      <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<script>
+  const menuButton = document.querySelector('.menu-toggle');
+  const mainNav = document.getElementById('main-nav');
+  const navGroups = Array.from(document.querySelectorAll('.nav-group'));
+  const desktop = window.matchMedia('(min-width: 1081px)');
+  let activeGroup = null;
+  let pinned = false;
+
+  function showGroup(group, persist = false) {
+    activeGroup = group;
+    pinned = persist;
+    navGroups.forEach(item => {
+      item.classList.toggle('open', item === group);
+      item.querySelector('.nav-group-label').setAttribute('aria-expanded', String(item === group));
+    });
+  }
+
+  function openMenu(open) {
+    showGroup(null);
+    menuButton.setAttribute('aria-expanded', String(open));
+    mainNav.classList.toggle('is-open', open);
+  }
+
+  menuButton.addEventListener('click', () => openMenu(!mainNav.classList.contains('is-open')));
+  desktop.addEventListener('change', () => openMenu(false));
+  navGroups.forEach(group => {
+    const button = group.querySelector('.nav-group-label');
+    button.addEventListener('click', () => {
+      if (group === activeGroup && pinned) showGroup(null);
+      else showGroup(group, true);
+    });
+    group.addEventListener('pointerenter', event => {
+      if (desktop.matches && event.pointerType === 'mouse' && activeGroup !== group) showGroup(group);
+    });
+    group.addEventListener('pointerleave', () => {
+      if (activeGroup === group && !pinned && !group.contains(document.activeElement)) showGroup(null);
+    });
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape') return;
+    if (mainNav.classList.contains('is-open')) {
+      openMenu(false);
+      menuButton.focus();
+    } else if (activeGroup) {
+      const button = activeGroup.querySelector('.nav-group-label');
+      showGroup(null);
+      button.focus();
+    }
+  });
+  document.addEventListener('focusin', event => {
+    if (activeGroup && !activeGroup.contains(event.target)) showGroup(null);
+  });
+  document.addEventListener('click', event => {
+    if (!event.target.closest('.nav-group')) showGroup(null);
+    if (!event.target.closest('.site-header')) openMenu(false);
+  });
+</script>

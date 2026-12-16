@@ -1,0 +1,122 @@
+[
+  {
+    "key": "10.1007/s11012-024-01810-5",
+    "doi": "https://doi.org/10.1007/s11012-024-01810-5",
+    "title": "On the reliability of the dynamic terrain method to generate ABL winds for environmental applications",
+    "journal": "Meccanica",
+    "authors": "Theodore Potsis, Alessio Ricci, Ted Stathopoulos",
+    "members": [],
+    "year": 2024,
+    "published": "2024-05-13"
+  },
+  {
+    "key": "10.1007/s11012-024-01826-x",
+    "doi": "https://doi.org/10.1007/s11012-024-01826-x",
+    "title": "Review of OpenFOAM applications in the computational wind engineering: from wind environment to wind structural engineering",
+    "journal": "Meccanica",
+    "authors": "Alessio Ricci",
+    "members": [],
+    "year": 2024,
+    "published": "2024-06-06"
+  },
+  {
+    "key": "10.1007/s00382-025-07872-9",
+    "doi": "https://doi.org/10.1007/s00382-025-07872-9",
+    "title": "Skilful seasonal predictions of droughts in the Mediterranean region",
+    "journal": "Climate Dynamics",
+    "authors": "Thomas Dal Monte, Andrea Alessandri, Annalisa Cherchi, Marco Gaetani",
+    "members": [],
+    "year": 2025,
+    "published": "2025-10-28"
+  },
+  {
+    "key": "10.1007/s11012-024-01816-z",
+    "doi": "https://doi.org/10.1007/s11012-024-01816-z",
+    "title": "An automated geometry generation procedure for CWE applications in OpenFOAM: the case study of a thunderstorm downburst moving over Genoa city",
+    "journal": "Meccanica",
+    "authors": "Josip Žužul, Alessio Ricci, Massimiliano Burlando",
+    "members": [],
+    "year": 2024,
+    "published": "2024-05-23"
+  },
+  {
+    "key": "10.1016/j.buildenv.2025.112664",
+    "doi": "https://doi.org/10.1016/j.buildenv.2025.112664",
+    "title": "Atmospheric wind effects on depressurization for indoor asbestos pollution containment: Experimental analysis and a ventilation network model validation",
+    "journal": "Building and Environment",
+    "authors": "A.K.R. Jayakumari, R. Guichard, S. Gillmeier, A. Ricci, B. Blocken",
+    "members": [],
+    "year": 2025,
+    "published": "2025-03-01"
+  },
+  {
+    "key": "10.1038/s41612-025-01121-w",
+    "doi": "https://doi.org/10.1038/s41612-025-01121-w",
+    "title": "Unravelling drivers of the future Mediterranean precipitation paradox during cyclones",
+    "journal": "npj Climate and Atmospheric Science",
+    "authors": "Marco Chericoni, Giorgia Fosser, Emmanouil Flaounas, Marco Gaetani, Alessandro Anav",
+    "members": [],
+    "year": 2025,
+    "published": "2025-07-09"
+  },
+  {
+    "key": "10.1016/j.uclim.2025.102544",
+    "doi": "https://doi.org/10.1016/j.uclim.2025.102544",
+    "title": "CFD simulation of pollutant dispersion in a street canyon with realistic car sources: The potential of green infrastructure configurations",
+    "journal": "Urban Climate",
+    "authors": "Peng Qin, Alessio Ricci, Bert Blocken",
+    "members": [],
+    "year": 2025,
+    "published": "2025-08-01"
+  },
+  {
+    "key": "10.1016/j.compag.2024.108933",
+    "doi": "https://doi.org/10.1016/j.compag.2024.108933",
+    "title": "Comparison of deep learning models for milk production forecasting at national scale",
+    "journal": "Computers and Electronics in Agriculture",
+    "authors": "Luigi Cesarini, Rui Gonçalves, Mario Martina, Xavier Romão, Beatrice Monteleone, Fernando Lobo Pereira, Rui Figueiredo",
+    "members": [],
+    "year": 2024,
+    "published": "2024-06-01"
+  },
+  {
+    "key": "10.1016/j.scitotenv.2024.177099",
+    "doi": "https://doi.org/10.1016/j.scitotenv.2024.177099",
+    "title": "Modeling traffic pollutants in a street canyon by CFD: Idealized line sources versus multiple realistic car sources",
+    "journal": "Science of The Total Environment",
+    "authors": "P. Qin, A. Ricci, B. Blocken",
+    "members": [],
+    "year": 2024,
+    "published": "2024-12-01"
+  },
+  {
+    "key": "10.1016/j.jhydrol.2025.133324",
+    "doi": "https://doi.org/10.1016/j.jhydrol.2025.133324",
+    "title": "Orographic control on bias and uncertainty in extreme sub-daily precipitation simulations from a convection-permitting ensemble",
+    "journal": "Journal of Hydrology",
+    "authors": "Nathalia Correa-Sánchez, Eleonora Dallan, Francesco Marra, Giorgia Fosser, Marco Borga",
+    "members": [],
+    "year": 2025,
+    "published": "2025-10-01"
+  },
+  {
+    "key": "10.1093/icc/dtae006",
+    "doi": "https://doi.org/10.1093/icc/dtae006",
+    "title": "Fiscal transfers and common debt in a Monetary Union: a multi-country agent–based stock flow consistent model",
+    "journal": "Industrial and Corporate Change",
+    "authors": "Alessandro Caiani, Ermanno Catullo",
+    "members": [],
+    "year": 2024,
+    "published": "2024-01-29"
+  },
+  {
+    "key": "10.1175/bams-d-23-0230.1",
+    "doi": "https://doi.org/10.1175/bams-d-23-0230.1",
+    "title": "Cyclogenesis in the Tropical Atlantic: First Scientific Highlights from the Clouds–Atmospheric Dynamics–Dust Interactions in West Africa (CADDIWA) Field Campaign",
+    "journal": "Bulletin of the American Meteorological Society",
+    "authors": "Cyrille Flamant, Jean-Pierre Chaboureau, Julien Delanoë, Marco Gaetani, Cédric Jamet, Christophe Lavaysse, Olivier Bock, Maurus Borne, et al.",
+    "members": [],
+    "year": 2024,
+    "published": "2024-02-01"
+  }
+]

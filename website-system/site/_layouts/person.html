@@ -1,0 +1,53 @@
+---
+layout: default
+---
+<div class="container person-profile">
+  <div class="person-header">
+    <div class="person-photo-large">
+      {% if page.photo and page.photo != "" %}
+        <img src="{{ page.photo | relative_url }}" alt="{{ page.name }}">
+      {% else %}
+        <div class="person-photo-placeholder">{{ page.name | slice: 0 }}</div>
+      {% endif %}
+    </div>
+    <div class="person-details">
+      <h1 class="person-name">{{ page.name }}</h1>
+      <p class="person-position">{{ page.position }}</p>
+      <div class="person-social-links">
+        {% include email-icon.html address=page.email recipient=page.name %}
+        {% if page.orcid and page.orcid != '' %}
+          <a href="{{ page.orcid }}" target="_blank" rel="noreferrer" title="ORCID" class="person-social-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zM7.369 4.378c.525 0 .947.431.947.947s-.422.947-.947.947a.95.95 0 0 1-.947-.947c0-.525.422-.947.947-.947zm-.722 3.038h1.444v10.041H6.647V7.416zm3.562 0h3.9c3.712 0 5.344 2.653 5.344 5.025 0 2.578-2.016 5.025-5.325 5.025h-3.919V7.416zm1.444 1.303v7.444h2.297c3.272 0 4.022-2.484 4.022-3.722 0-1.209-.553-3.722-3.916-3.722h-2.403z"/></svg>
+            ORCID
+          </a>
+        {% endif %}
+        {% if page.website %}
+          <a href="{{ page.website }}" target="_blank" rel="noreferrer" title="Personal Website" class="person-social-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            Website
+          </a>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  {% assign biography = content | strip %}
+  {% unless biography == "" %}
+  <div class="person-bio content-block">
+    <h2>Biography</h2>
+    {{ content }}
+  </div>
+  {% endunless %}
+  {% if page.orcid and page.orcid != "" %}
+    {% assign shown = 0 %}
+    {% for paper in site.data.member_articles %}
+      {% if paper.members contains page.slug %}
+        {% if shown == 0 %}<section class="content-block"><h2>Recent publications</h2><ul class="plain-list">{% endif %}
+        <li>{{ paper.year }} · <a href="{{ paper.doi | escape }}">{{ paper.title | escape }}</a> · <em>{{ paper.journal | escape }}</em></li>
+        {% assign shown = shown | plus: 1 %}
+        {% if shown == 5 %}{% break %}{% endif %}
+      {% endif %}
+    {% endfor %}
+    {% if shown > 0 %}</ul></section>{% endif %}
+  {% endif %}
+</div>

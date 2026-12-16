@@ -1,0 +1,84 @@
+name: CARISMA Centre
+description: Climate change impact studies for risk management at IUSS Pavia.
+url: https://iusspavia-carisma.github.io
+baseurl: ''
+seo:
+  title: CARISMA | IUSS Pavia
+  description: Research group on climate change impact studies for risk management based at IUSS Pavia in Italy
+lab:
+  name: CARISMA
+  full_name: Climate change impAct studies for RISk MAnagement
+  tagline: Research centre on climate change, impacts and risk management at IUSS Pavia
+  iuss_pavia:
+    name: IUSS Pavia
+    href: https://www.iusspavia.it/en
+  department: Climate, Sustainability and Risk
+  university: University School for Advanced Studies - IUSS Pavia
+  location: Pavia, Italy
+  founded: 2019
+social:
+  github: https://github.com/IUSSPavia-CARISMA
+navigation:
+- title: About us
+  children:
+  - title: About
+    url: /about/
+  - title: People
+    url: /people/
+- title: Research & Education
+  children:
+  - title: Research
+    url: /research/
+  - title: Publications
+    url: /publications/
+  - title: Education
+    url: /education/
+- title: News & Outreach
+  children:
+  - title: News
+    url: /news/
+  - title: Outreach
+    url: /outreach/
+  - title: Resources
+    url: /resources/
+- title: Contact
+  url: /contact/
+colors:
+  primary: '#2563eb'
+  secondary: '#059669'
+  accent: '#dc2626'
+  dark: '#1f2937'
+  light: '#f9fafb'
+collections:
+  people:
+    output: true
+    permalink: /people/:name/
+  research:
+    output: true
+    permalink: /research/:name/
+  news:
+    output: true
+    permalink: /news/:title/
+markdown: kramdown
+highlighter: rouge
+future: true
+plugins:
+- jekyll-feed
+- jekyll-sitemap
+- jekyll-seo-tag
+defaults:
+- scope:
+    path: ''
+    type: news
+  values:
+    layout: post
+- scope:
+    path: ''
+    type: people
+  values:
+    layout: person
+- scope:
+    path: ''
+    type: research
+  values:
+    layout: project

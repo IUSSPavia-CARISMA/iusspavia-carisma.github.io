@@ -1,0 +1,17 @@
+---
+layout: page
+---
+{% include updates-nav.html %}
+<div class="prose-block page-section">
+  {{ content }}
+</div>
+{% for event in site.data.events %}
+<section class="education-month-block">
+  <h2>{{ event.title | escape }}</h2>
+  <div class="education-course-grid">
+    {% for card in event.cards %}
+      <div class="education-course-card">{{ card | markdownify | replace: '<a href=', '<a class="education-card-cta" href=' }}</div>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}

@@ -1,0 +1,23 @@
+---
+layout: page
+---
+{% include updates-nav.html %}
+<div class="prose-block page-section">
+  {{ content | replace: "<p>", '<p class="section-intro">' }}
+</div>
+
+<div class="news-list">
+  {% assign sorted_news = site.news | sort: "date" | reverse %}
+  {% for post in sorted_news %}
+  <article class="news-item news-item-bordered">
+    <time class="news-date" datetime="{{ post.date | date_to_xmlschema }}">
+      {{ post.date | date: "%B %-d, %Y" }}
+    </time>
+    <div class="news-content">
+      <h2 class="news-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p class="news-excerpt">{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+      <a href="{{ post.url | relative_url }}" class="read-more">Read more →</a>
+    </div>
+  </article>
+  {% endfor %}
+</div>

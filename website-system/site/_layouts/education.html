@@ -1,0 +1,25 @@
+---
+layout: page
+---
+{{ content }}
+{% assign courses = site.pages | where: "layout", "syllabus" | sort: "course_order" %}
+{% for course in courses %}
+  {% if course.month != previous_month %}
+    {% unless forloop.first %}</div></section>{% endunless %}
+    <section class="course-month">
+      <h2>{{ course.month | escape }}</h2>
+      <div class="course-grid">
+    {% assign previous_month = course.month %}
+  {% endif %}
+  <article class="course-summary" id="{{ course.url | split: '/' | last | escape }}">
+    <h3>{{ course.card_title | default: course.title | escape }}</h3>
+    <div class="course-meta">
+      {% if course.duration and course.duration != '' %}<p>{{ course.duration | escape }}</p>{% endif %}
+      {% assign contact_name = course.title | prepend: 'the course organiser for ' %}
+      {% include email-icon.html address=course.contact recipient=contact_name %}
+    </div>
+    {% assign details = course.content | strip %}
+    {% if details != '' %}<a class="course-details" href="{{ course.url | relative_url }}">View syllabus →</a>{% endif %}
+  </article>
+  {% if forloop.last %}</div></section>{% endif %}
+{% endfor %}

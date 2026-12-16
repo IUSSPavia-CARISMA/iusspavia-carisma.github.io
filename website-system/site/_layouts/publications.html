@@ -1,0 +1,17 @@
+---
+layout: page
+---
+<div class="prose-block page-section">
+  {{ content }}
+  {% for paper in site.data.member_articles %}
+    {% if paper.year != previous_year %}
+      {% unless forloop.first %}</ul>{% endunless %}
+      <h2>{{ paper.year }}</h2>
+      <ul class="plain-list paper-list">
+      {% assign previous_year = paper.year %}
+    {% endif %}
+    <li><a href="{{ paper.doi | escape }}">{{ paper.title | escape }}</a>
+      <br>{{ paper.authors | escape }} · <em>{{ paper.journal | escape }}</em></li>
+    {% if forloop.last %}</ul>{% endif %}
+  {% endfor %}
+</div>

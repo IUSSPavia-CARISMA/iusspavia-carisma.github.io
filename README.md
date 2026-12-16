@@ -1,186 +1,50 @@
-# CARISMA Lab Website Template (Jekyll + GitHub Pages)
+# Editing CARISMA
 
-A reusable Jekyll template for research groups that need:
-- a clear institutional homepage
-- people profiles
-- research project pages
-- news posts
-- publication listing
-- automatic deployment on GitHub Pages
+Start in [content](content). Click a file to edit the text. Keep its filename so existing links continue to work. Use the [templates](templates) for new entries.
 
-This repository currently contains CARISMA content, but the structure is template-ready and can be adapted for any research group.
+| I want to change | Open |
+| --- | --- |
+| Homepage text and slideshow | [homepage.md](content/homepage.md) |
+| A profile, portrait, country or ORCID | [people](content/people) |
+| A seminar or announcement | [news](content/news) |
+| A course card and syllabus | [education](content/education) |
+| A project or research area | [research](content/research) or [research.md](content/research.md) |
+| An outreach event | [outreach](content/outreach) |
+| History, location or contact details | [about.md](content/about.md), [location.md](content/location.md), [contact.md](content/contact.md) |
+| Resource links | [resources.md](content/resources.md) |
+| Publication page title | [publications.md](content/publications.md) |
 
-## Live site
+## Add someone
 
-- Production URL pattern (project site): `https://<org-or-user>.github.io/<repo>/`
-- In this repo: `https://iusspavia-carisma.github.io/lab-website/`
+1. Copy [person.md](templates/person.md) into [content/people](content/people) and rename it with the person's name, such as jane-smith.md.
+2. Fill in the fields above the second line of three dashes. A biography is optional. Leave the space below the header blank to show only the profile details. Add text there to display the Biography section. Leave unknown fields blank.
+3. For an optional portrait, upload the picture to [images/people](images/people) and enter just its filename, including the extension.
 
-## Stack
+That profile supplies the directory, member count, country map and publication search. Use the same country spelling as existing profiles. A country without a stored map position still appears in the totals and list. To move someone to former members, add **former: true** in the header. The previous former members are listed in [people.md](content/people.md).
 
-- Jekyll `~> 4.3`
-- Ruby (CI uses Ruby `3.2`)
-- GitHub Actions workflow for Pages deploy: [`.github/workflows/jekyll.yml`](.github/workflows/jekyll.yml)
+## Add an announcement, course, project or event
 
-## Quick start
+Copy the matching [template](templates) into the corresponding folder under content. Use a short lowercase filename with hyphens and the .md extension. For news use a date prefix such as 2027-03-15-climate-seminar.md. Change **published: false** to **published: true** when ready. Future dates appear immediately. For courses use a full English month with year, such as March 2027. Course cards are grouped automatically. Leave the space below the header empty for a card only. Add a description there to display a View syllabus link.
 
-1. Clone the repository.
-2. Install dependencies:
-   ```bash
-   bundle install
-   ```
-3. Start local server:
-   ```bash
-   bundle exec jekyll serve
-   ```
-4. Open:
-   ```text
-   http://localhost:4000/lab-website/
-   ```
+To edit on GitHub, open the relevant folder and use **Add file → Create new file**. Paste the template, fill in the details, then use **Preview** to check the text. Use **Commit changes** to save to a branch for review. Merging into main publishes the site.
 
-If your local Ruby does not match `Gemfile.lock` (for example missing Bundler `2.5.6`), either:
-- install the required bundler version, or
-- update lockfile/bundler version consistently for your team.
+## Email icons
 
-## Deployment model (GitHub Pages)
+Use the email field in a profile, contact in a course, or contact_email and contact_name in an announcement. Leave an address blank to omit the envelope. Avoid typing addresses in the body text if you want to show only the icon. Anyone can still read the address from the link or the public source files.
 
-Deploy is automatic on push to `main` through GitHub Actions.
+## Markdown basics
 
-Workflow:
-- Build Jekyll site
-- Upload `_site` artifact
-- Deploy to GitHub Pages environment
+    ## What to bring
 
-Required repository settings:
-1. `Settings` -> `Pages`
-2. Source: `GitHub Actions`
-3. Ensure Actions are enabled for the repository
+    Please arrive **ten minutes early**.
 
-## Configuration guide
+    - Notebook
+    - [Programme](/assets/pdf/programme.pdf)
 
-Main configuration is in [`_config.yml`](_config.yml).
+Put PDFs in [content/pdf](content/pdf). The public path starts with /assets/pdf/. Put slideshow photos in [images/slider](images/slider). Quote header values containing a colon followed by a space.
 
-Important keys:
-- `url`: full base domain, e.g. `https://example.github.io`
-- `baseurl`:
-  - `"/repo-name"` for project pages
-  - `""` for user/org root pages
-- `name`, `description`: generic site metadata
-- `seo.title`, `seo.description`: social preview/homepage metadata
-- `lab.*`: lab identity, mission text, activities, collaborations, homepage sections
-- `navigation`: top menu links
-- `social`: footer links
+## Publications
 
-After changing `_config.yml`, restart local Jekyll server.
+Enter the member's confirmed ORCID once. The site checks Crossref every Monday and on publication. It shows the current calendar year and the previous two. The homepage shows three recent results and member profiles show up to five. Matching requires the publisher to supply the author's ORCID. Names alone are never used. The existing twelve unmatched articles remain until they age out.
 
-## Content structure
-
-### Top-level pages
-
-Editable markdown pages:
-- [`index.md`](index.md)
-- [`about.md`](about.md)
-- [`people.md`](people.md)
-- [`research.md`](research.md)
-- [`publications.md`](publications.md)
-- [`education.md`](education.md)
-- [`resources.md`](resources.md)
-- [`news.md`](news.md)
-- [`contact.md`](contact.md)
-
-### Collections
-
-- `_people/` -> profile pages
-- `_research/` -> project/research detail pages
-- `_news/` -> dated news posts
-
-Layouts:
-- [`_layouts/person.html`](_layouts/person.html)
-- [`_layouts/research.html`](_layouts/research.html)
-- [`_layouts/post.html`](_layouts/post.html)
-
-### Add a person
-
-1. Copy [`_people/_template.md`](_people/_template.md)
-2. Rename to `firstname-lastname.md`
-3. Fill front matter (`name`, `slug`, `position`, contact links, etc.)
-4. Set `published: true` (or remove the line) when ready
-5. Optional: add photo in `assets/img/people/` and set `photo`
-6. Optional: update [`assets/carisma_people.csv`](assets/carisma_people.csv) for your own tracking
-
-### Add a news post
-
-1. Copy [`_news/_template.md`](_news/_template.md)
-2. Rename to `YYYY-MM-DD-short-title.md`
-3. Fill `title`, `date`, `author`, body content
-4. Set `published: true` (or remove `published: false`)
-
-### Add a research project
-
-1. Add a markdown file in `_research/`
-2. Include at least:
-   ```yaml
-   ---
-   title: "Project Name"
-   project: true
-   ---
-   ```
-3. Optional fields consumed by layout:
-   - `subtitle`
-   - `status`
-   - `funding`
-   - `team` (list)
-
-## Publications workflow
-
-Manual file:
-- [`publications.md`](publications.md)
-
-Automated generator:
-- script: [`scripts/generate_publications_md.rb`](scripts/generate_publications_md.rb)
-- input CSV: [`assets/carisma_pub.csv`](assets/carisma_pub.csv)
-
-Run:
-```bash
-ruby scripts/generate_publications_md.rb
-```
-
-The script rebuilds `publications.md` from CSV rows.
-
-## Branding and assets
-
-- Main stylesheet: [`assets/css/main.css`](assets/css/main.css)
-- Shared layout/head metadata: [`_layouts/default.html`](_layouts/default.html)
-- Navigation/footer includes:
-  - [`_includes/navigation.html`](_includes/navigation.html)
-  - [`_includes/footer.html`](_includes/footer.html)
-- Hero slider include: [`_includes/hero-slider.html`](_includes/hero-slider.html)
-- Images/PDFs: `assets/img/`, `assets/pdf/`
-
-## Reusing this template for a new lab
-
-1. Fork or copy this repository.
-2. Replace lab identity fields in `_config.yml`:
-   - `lab.name`, `lab.full_name`, `lab.tagline`, contacts, collaborations
-3. Replace logo/images in `assets/img/`.
-4. Replace people/news/research collections with your content.
-5. Update `url` and `baseurl` based on your GitHub Pages target.
-6. Push to `main` and verify Pages deployment in Actions.
-
-## Common issues
-
-### Site not updating after push
-
-Check:
-1. Actions run succeeded (`Deploy Jekyll site to Pages`)
-2. Pages source is `GitHub Actions`
-3. You are opening the correct URL with `baseurl`
-4. Hard refresh browser cache
-
-### Wrong Telegram/Slack/LinkedIn preview
-
-- Preview uses Open Graph/Twitter metadata in [`_layouts/default.html`](_layouts/default.html), not visible page text.
-- After updating metadata, social apps may cache old previews. Test with a temporary query param (example: `?v=2`).
-
-## License
-
-See [`LICENCE.md`](LICENCE.md).
+[Build and maintenance notes](website-system/README.md)
